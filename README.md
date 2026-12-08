@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://github.com/Joao-Abner.png" width="120" height="120" alt="João Abner Pereira de Almeida" />
+<img src="./assets/banner.svg" width="100%" alt="João Abner Pereira de Almeida" />
 
-# João Abner Pereira de Almeida
+<br/>
+
+<img src="https://wsrv.nl/?url=github.com/Joao-Abner.png&w=136&h=136&fit=cover&mask=circle" width="128" height="128" alt="João Abner Pereira de Almeida" />
+
+<br/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Estagi%C3%A1rio+de+Sistemas+e+Aplica%C3%A7%C3%B5es;Acad%C3%AAmico+em+Sistemas+para+Internet+%40+UTFPR;Millpar+%E2%80%A2+Guarapuava%2C+PR)](https://git.io/typing-svg)
 
