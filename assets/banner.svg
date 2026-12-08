@@ -1,0 +1,39 @@
+<svg width="860" height="170" viewBox="0 0 860 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#1B3A6B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2F81F7"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#58A6FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="860" height="170" rx="14" fill="url(#bg)"/>
+  <rect width="860" height="170" rx="14" fill="url(#grid)"/>
+
+  <!-- Subtle decorative wave -->
+  <path d="M0 132 Q 215 96, 430 128 T 860 116 L 860 170 L 0 170 Z" fill="#2F81F7" fill-opacity="0.10"/>
+  <path d="M0 148 Q 260 122, 520 146 T 860 138 L 860 170 L 0 170 Z" fill="#58A6FF" fill-opacity="0.08"/>
+
+  <!-- Top accent bar -->
+  <rect x="330" y="34" width="200" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Name -->
+  <text x="430" y="88" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0.4">
+    João Abner Pereira de Almeida
+  </text>
+
+  <!-- Subtitle -->
+  <text x="430" y="122" text-anchor="middle" fill="#A5C8FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" letter-spacing="1.4">
+    SISTEMAS E APLICAÇÕES  •  SISTEMAS PARA INTERNET @ UTFPR
+  </text>
+
+  <!-- Border -->
+  <rect x="0.5" y="0.5" width="859" height="169" rx="13.5" stroke="#2F81F7" stroke-opacity="0.28"/>
+</svg>
