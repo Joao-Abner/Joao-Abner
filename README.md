@@ -189,7 +189,17 @@ Aplicações full-stack em equipe com HTML5, CSS, JavaScript, PHP, Laravel e Vue
 
 ## Estatísticas
 
-<img src="https://github-stats-extended.vercel.app/api?username=Joao-Abner&show_icons=true&count_private=true&..."/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended.vercel.app/api?username=Joao-Abner&show_icons=true&count_private=true&include_all_commits=true&theme=dark_github&cache_seconds=1800"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Joao-Abner&show_icons=true&count_private=true&include_all_commits=true&theme=light_github&cache_seconds=1800"
+    alt="Estatísticas de João Abner"
+    height="170"
+  />
+</picture>
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Joao-Abner&layout=compact&theme=transparent&hide_border=true&title_color=2F81F7&text_color=8B949E&locale=pt-br" alt="Top Languages" height="170" />
 
 <br/>
